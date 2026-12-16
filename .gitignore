@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.db
+*.db-*
+*.sqlite3
+.env
+.env.*
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+.vite/
+
+# ESP32 local secrets
+firmware/esp32_smart_toilet/config.h
+
+# OS / Editors
+.DS_Store
+*.log

@@ -1,0 +1,35 @@
+{
+  "telemetry_topic": "smart_toilet/esp32-unit-01/telemetry",
+  "telemetry_payload": {
+    "device_id": "esp32-unit-01",
+    "occupied": false,
+    "occupancy_count_inside": 0,
+    "entries_delta": 0,
+    "exits_delta": 0,
+    "gas_ppm": 190.5,
+    "water_tank_pct": 74.0,
+    "water_tank_cm": 28.4,
+    "dustbin_fill_pct": 42.0,
+    "dustbin_cm": 30.1,
+    "floor_moisture_pct": 48.0,
+    "water_leakage": false,
+    "water_flow_lpm": 3.85,
+    "sensor_health": {
+      "pir": "ok",
+      "ir_entry": "ok",
+      "ir_exit": "ok",
+      "mq135": "ok",
+      "ultrasonic_tank": "ok",
+      "ultrasonic_bin": "ok",
+      "moisture": "ok",
+      "leakage": "ok",
+      "flow_sensor": "ok"
+    }
+  },
+  "command_topic": "smart_toilet/esp32-unit-01/commands",
+  "command_payload": {
+    "actuator": "exhaust_fan",
+    "state": true
+  }
+}
+
